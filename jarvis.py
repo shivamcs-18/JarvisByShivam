@@ -7,7 +7,7 @@ import os
 import random
 import pyautogui
 import pyjokes
-#this is shivam's first repo
+#this is khyati's first repo
 engine = pyttsx3.init()
 voices = engine.getProperty('voices')
 engine.setProperty('voice', voices[1].id)  
